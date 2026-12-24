@@ -31,11 +31,11 @@
 </form></div>
 </section>
 <section id="printArea" class="card print-only hidden"></section>
-</main><footer>Just Another Repair · Mobile Tech · 3.8.3</footer>
+</main><footer>Just Another Repair · Mobile Tech · 4.1.1</footer>
 <script>
 (()=>{
 'use strict';
-const API='https://jarvis-4-0.gordon-turner-88.workers.dev/manager-api'; // FIXED 24-Dec-2026 - no longer uses API-NEW
+const API='https://jarvis-4-0.gordon-turner-88.workers.dev/manager-api';
 const $=id=>document.getElementById(id);let token=localStorage.getItem('mobileTechToken')||'';let currentUser=null,currentJob=null,jobs=[],sheets=[],drafts=[],repairNumber=0;
 const locations=['External','Hallway','Bedroom','Lounge','Reading room','Toilet','En-suite','Cupboard','Dining room','Office','Roof','Balcony','Other'];
 const items=['Sink','Bath','Shower tray','Ceramics','Worktop','Carcass','Internal door','External door','Bifold','Patio door','Window','Threshold','Frame','Banister','Spindle','Cupboard door','Cill','Panel','Glazing','Cladding','Flashing','Furniture','Other'];
